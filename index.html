@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IoT’nDrone IRC Club — SwiftWings</title>
+
+  <!-- fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@600;900&display=swap" rel="stylesheet">
+
+  <!-- external stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="IoT'nDrone Home">
+        <div class="logo" aria-hidden="true">ID</div>
+        <div class="brand-text">
+          <div class="title">IoT’nDrone IRC Club</div>
+          <div class="subtitle">Innovating the skies, one node at a time</div>
+        </div>
+      </a>
+
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#areas">Areas</a></li>
+          <li><a href="#advisor">Advisor</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="theme-segment" role="radiogroup" aria-label="Theme">
+          <button id="themeLight" role="radio" aria-checked="false" class="seg-btn" tabindex="0">Light</button>
+          <button id="themeDark" role="radio" aria-checked="false" class="seg-btn" tabindex="0">Dark</button>
+          <div class="seg-indicator" aria-hidden="true"></div>
+        </div>
+
+        <a class="btn-primary header-join" href="#join">Join</a>
+        <button class="menu-toggle" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO (GIF + fallbacks + panel) -->
+  <section id="home" class="hero" aria-label="Hero">
+    <!-- primary GIF (your repo/public/img path). If it fails, JS fallback will switch to uploaded local png below. -->
+    <img id="heroGif" class="hero-gif" src="img/teetuch-timgasigum-star-space.gif" alt="" aria-hidden="true">
+
+    <div class="hero-media"
+         style="background-image:
+            url('https://images.unsplash.com/photo-1508612761958-e931d843bddb?auto=format&fit=crop&w=2100&q=80'),
+            url('/mnt/data/5ab80a18-831a-4329-aa66-8cee296b97f7.png');"
+         aria-hidden="true"></div>
+
+    <div class="hero-gradient" aria-hidden="true"></div>
+
+    <div class="hero-panel container" role="region" aria-label="Intro">
+      <h1 class="hero-title">Welcome to the IoT’nDrone IRC Club</h1>
+      <p class="lead">We explore drones, embedded systems, and IoT — building safe, creative, and useful aerial solutions.</p>
+      <div class="hero-actions">
+        <a class="btn-ghost" href="#events">Event Highlights</a>
+        <a class="btn-primary" href="#join">Join Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events" class="section">
+    <div class="container">
+      <h2 class="section-title">SwiftWings 2025 — Event Highlights</h2>
+      <p class="section-lead">A quick look at our most exciting day: live testing and performance flights.</p>
+
+      <div class="event-full">
+        <div class="event-media card"
+             style="background-image:
+               url('https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?auto=format&fit=crop&w=2000&q=80'),
+               url('/mnt/data/5ab80a18-831a-4329-aa66-8cee296b97f7.png');"
+             role="img" aria-label="Event photo"></div>
+
+        <aside class="card info-card info-floating" role="note" aria-labelledby="event-title">
+          <h3 id="event-title">Day 3: Testing & Flight</h3>
+          <p class="muted">Real-time flight demonstrations, scoring, and technical reviews by the judges.</p>
+          <div class="carousel-dots" id="carouselDots" aria-hidden="false">
+            <button aria-label="Slide 1" class="dot active"></button>
+            <button aria-label="Slide 2" class="dot"></button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- AREAS -->
+  <section id="areas" class="section light-section">
+    <div class="container">
+      <div class="areas-head">
+        <h2 class="section-title">Our Areas of Work</h2>
+        <p class="section-lead">From concept to flight: hardware, software, and system integration.</p>
+      </div>
+
+      <div class="grid-areas clean-grid">
+        <article class="area-card card animate-up">
+          <div class="area-media"><div class="area-icon" style="background-image:url('https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=900&q=80')"></div></div>
+          <div class="area-body"><h3 class="area-title">Multirotor</h3><p class="area-desc">Design and tuning of multirotor platforms and flight controllers.</p></div>
+        </article>
+
+        <article class="area-card card animate-up" style="transition-delay:60ms">
+          <div class="area-media"><div class="area-icon" style="background-image:url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80')"></div></div>
+          <div class="area-body"><h3 class="area-title">AI &amp; Vision</h3><p class="area-desc">Computer vision, autonomy, and mission-level planning.</p></div>
+        </article>
+
+        <article class="area-card card animate-up" style="transition-delay:120ms">
+          <div class="area-media"><div class="area-icon" style="background-image:url('https://butterflymx.com/wp-content/uploads/2022/11/smart-building-iot.jpg')"></div></div>
+          <div class="area-body"><h3 class="area-title">IoT Systems</h3><p class="area-desc">Sensor networks, telemetry, and cloud integration.</p></div>
+        </article>
+
+        <article class="area-card card animate-up" style="transition-delay:180ms">
+          <div class="area-media"><div class="area-icon" style="background-image:url('https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=80')"></div></div>
+          <div class="area-body"><h3 class="area-title">Fixed-Wing</h3><p class="area-desc">Long-range airframes and energy-efficient flight.</p></div>
+        </article>
+
+        <article class="area-card card animate-up" style="transition-delay:240ms">
+          <div class="area-media"><div class="area-icon" style="background-image:url('https://images.unsplash.com/photo-1554475901-4538ddfbccc2?auto=format&fit=crop&w=900&q=80')"></div></div>
+          <div class="area-body"><h3 class="area-title">3D Printing</h3><p class="area-desc">Rapid prototyping for custom components.</p></div>
+        </article>
+
+        <article class="area-card card animate-up" style="transition-delay:300ms">
+          <div class="area-media"><div class="area-icon" style="background-image:url('https://holisticot.org/wp-content/uploads/2013/02/research-clipart-593533-iation-terms-Vector-illustration-Stock-Vector.jpg')"></div></div>
+          <div class="area-body"><h3 class="area-title">Research &amp; More</h3><p class="area-desc">Projects spanning robotics, controls, and embedded systems.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADVISOR -->
+  <section id="advisor" class="section">
+    <div class="container advisor-wrap">
+      <div class="advisor-card card animate-up">
+        <img class="advisor-photo" src="img/pakYusril.png" alt="Faculty advisor photo (local)">
+        <div class="advisor-info">
+          <h3>Faculty Advisor</h3>
+          <blockquote class="advisor-quote">
+            <p>"As the Faculty Advisor, I am committed to guiding students toward applied learning and research in electronics, communications, and autonomous systems."</p>
+          </blockquote>
+          <p class="advisor-name">M. Yusril Helmi Setyawan, S.Kom., M.Kom.,SFPC. <span class="advisor-role">— Head of Dept., IRC</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" class="section light-section">
+    <div class="container">
+      <div class="join-card card center animate-up">
+        <div>
+          <h2>Ready to join?</h2>
+          <p class="muted">We welcome students from all backgrounds. Bring curiosity and a desire to build.</p>
+          <a class="btn-primary" href="#">Register Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="col">
+        <strong>IoT’nDrone IRC Club</strong>
+        <p class="muted">Innovating the skies, one node at a time.</p>
+      </div>
+
+      <div class="col">
+        <strong>Contact</strong>
+        <p class="muted">droneclub.mmmtm@gmail.com</p>
+      </div>
+
+      <div class="col">
+        <strong>Quick links</strong>
+        <p class="muted"><a href="#home">Home</a> · <a href="#events">Events</a> · <a href="#areas">Areas</a> · <a href="#join">Join</a></p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <small class="muted">© <span id="year"></span> IoT’nDrone IRC Club — Built with care.</small>
+      <button id="backToTop" class="back-top" aria-label="Back to top">↑</button>
+    </div>
+  </footer>
+
+  <!-- external script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
